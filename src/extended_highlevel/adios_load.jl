@@ -4,6 +4,10 @@ export adios_load
 
 Read variable data from ADIOS file with optional variable name(s) and step selection(s).
 
+'Step' below refers to the steps for each variable individually. ADIOS2 does not require
+all variables to be written on every step of the file, so it is not always possible to
+read a variable on every step of the file.
+
 # Arguments
 - First:
   - `file` (::`AdiosFile`): ADIOS file (opened with `mode_readRandomAccess`)
